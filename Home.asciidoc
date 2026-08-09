@@ -1,5 +1,7 @@
 Welcome to the hypervm wiki!
 
+*All mirrors are offline* - 2026
+
 There are still mirrors online,
 
 `Use this mirror: http://75.98.169.138/`
